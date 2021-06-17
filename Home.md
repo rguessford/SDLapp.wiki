@@ -6,7 +6,7 @@ stuff that this app does:
 
 ![](https://i.imgur.com/VKPSAcs.png)
 
-6/17/2021: It's my favorite zombie walking simulator, featuring:
+6/17/2021: It's my favorite zombie walking simulator, featuring:  
 Command based movement system, zombie animation code, and a few experiments in drawing lots of stuff, but not as much stuff as i'd like.
 
 [video](https://i.imgur.com/seuGzFx.mp4)
